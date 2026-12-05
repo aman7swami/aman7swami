@@ -1,4 +1,4 @@
-## Hi there 👋
+## hi  👋
 
 <!--
 **aman7swami/aman7swami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
